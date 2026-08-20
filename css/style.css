@@ -1,0 +1,95 @@
+/* ===============================
+   Springtime in Michigan - style.css
+   Stylesheet dùng chung cho index.html,
+   neighborhood.html, và parks.html
+   =============================== */
+
+/* 3. Style thẻ body: font-family và font-size */
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  color: #222222;
+  margin: 0;
+  background-color: #ffffff;
+}
+
+/* 4. Style thẻ header: background-color */
+header {
+  background-color: #e8f5e9;
+  padding: 15px 0;
+  text-align: center;
+}
+
+/* 5. Style thẻ nav: background-color */
+nav {
+  background-color: #1b5e20;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a:visited {
+  color: #ffffff;
+}
+
+/* 6. Style thẻ main: background-color và font-size */
+main {
+  background-color: #ffffff;
+  font-size: 17px;
+  padding: 20px 40px;
+}
+
+/* 7. Style thẻ footer: background-color */
+footer {
+  background-color: #1b5e20;
+  color: #ffffff;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+/* 8. Style thẻ li: display và width */
+li {
+  display: inline-block;
+  width: 160px;
+  padding: 8px 0;
+  text-align: center;
+}
+
+/* 9. Style thẻ h1: text-align, font-family, color */
+h1 {
+  text-align: center;
+  font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+  color: #1b5e20;
+}
+
+/* 10. Style thẻ p: line-height */
+p {
+  line-height: 1.6;
+}
+
+/* Styling bổ sung cho phần trưng bày ảnh */
+main img {
+  margin: 6px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+header img {
+  border-radius: 50%;
+}
